@@ -218,3 +218,4 @@ p{margin:0}
 .phero .tags{margin-top:16px}
 .phero .cta-row{margin-top:18px}
 @media (max-width:720px){ .facts{display:none} }
+.phero-img img,.hero-media img,.split-img img{height:auto}
