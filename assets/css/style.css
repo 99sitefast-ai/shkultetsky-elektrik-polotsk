@@ -198,3 +198,17 @@ p{margin:0}
   .hero-media img{aspect-ratio:4/3}
   .head-tel{display:none}
 }
+.hero-media img{aspect-ratio:4/3}
+.phero-img img{aspect-ratio:16/11}
+.phero-in{padding:14px 0 clamp(24px,3vw,40px)}
+.hero-in{padding:clamp(24px,3.2vw,44px) 0 clamp(26px,3.2vw,44px)}
+@media (max-width:720px){
+  .hero-in{padding:20px 0 24px}
+  .hero h1{font-size:26px;line-height:1.1}
+  .hero .lead{font-size:15px;margin-top:11px}
+  .facts{gap:7px 14px;margin-top:16px}
+  .fact{font-size:13px}
+  .hero-media img{aspect-ratio:16/10}
+  .cta-row{margin-top:18px}
+  .btn{padding:13px 18px;font-size:14.5px}
+}
